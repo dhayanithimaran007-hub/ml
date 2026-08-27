@@ -1,0 +1,124 @@
+{
+  "feature_names": [
+    "air_temperature_c",
+    "humidity_pct",
+    "soil_moisture_pct",
+    "soil_temperature_c"
+  ],
+  "target_name": "irrigation_required",
+  "random_state": 42,
+  "model_type": "RandomForestClassifier",
+  "selected_model": "baseline",
+  "selected_hyperparameters": {
+    "n_estimators": 300,
+    "random_state": 42,
+    "class_weight": null,
+    "n_jobs": -1
+  },
+  "test_size": 0.2,
+  "cross_validation": {
+    "method": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "scoring": [
+      "accuracy",
+      "balanced_accuracy",
+      "precision",
+      "recall",
+      "f1",
+      "roc_auc",
+      "pr_auc"
+    ],
+    "results": {
+      "baseline": {
+        "mean": {
+          "accuracy": 0.9945945945945948,
+          "balanced_accuracy": 0.9879047619047618,
+          "precision": 0.9942857142857143,
+          "recall": 0.9771428571428572,
+          "f1": 0.9855900621118012,
+          "roc_auc": 0.9994666666666665,
+          "pr_auc": 0.9978679886391026
+        },
+        "std": {
+          "accuracy": 0.0034186785515333833,
+          "balanced_accuracy": 0.0061838792688563475,
+          "precision": 0.011428571428571432,
+          "recall": 0.011428571428571432,
+          "f1": 0.009035648329265995,
+          "roc_auc": 0.00044098426296346557,
+          "pr_auc": 0.0017542323991678816
+        }
+      },
+      "primary": {
+        "mean": {
+          "accuracy": 0.9935135135135136,
+          "balanced_accuracy": 0.9872380952380952,
+          "precision": 0.9887301587301588,
+          "recall": 0.9771428571428572,
+          "f1": 0.9827731607033506,
+          "roc_auc": 0.9995428571428571,
+          "pr_auc": 0.9981744709263506
+        },
+        "std": {
+          "accuracy": 0.0021621621621621847,
+          "balanced_accuracy": 0.0048878580648976195,
+          "precision": 0.013804961844545337,
+          "recall": 0.011428571428571432,
+          "f1": 0.005674497884745864,
+          "roc_auc": 0.0002583744755476321,
+          "pr_auc": 0.001032974582165966
+        }
+      }
+    }
+  },
+  "final_test_metrics": {
+    "accuracy": 0.9698275862068966,
+    "balanced_accuracy": 0.9204545454545454,
+    "precision": 1.0,
+    "recall": 0.8409090909090909,
+    "f1": 0.9135802469135802,
+    "roc_auc": 0.9729206963249517,
+    "pr_auc": 0.9574644014694569,
+    "confusion_matrix": [
+      [
+        188,
+        0
+      ],
+      [
+        7,
+        37
+      ]
+    ],
+    "classification_report": {
+      "No Irrigation": {
+        "precision": 0.9641025641025641,
+        "recall": 1.0,
+        "f1-score": 0.9817232375979112,
+        "support": 188.0
+      },
+      "Irrigation Required": {
+        "precision": 1.0,
+        "recall": 0.8409090909090909,
+        "f1-score": 0.9135802469135802,
+        "support": 44.0
+      },
+      "accuracy": 0.9698275862068966,
+      "macro avg": {
+        "precision": 0.9820512820512821,
+        "recall": 0.9204545454545454,
+        "f1-score": 0.9476517422557458,
+        "support": 232.0
+      },
+      "weighted avg": {
+        "precision": 0.9709106984969055,
+        "recall": 0.9698275862068966,
+        "f1-score": 0.9687995669508829,
+        "support": 232.0
+      }
+    }
+  },
+  "dataset_row_count": 1157,
+  "dataset_sha256": "60be80f1567b204bbcfb4713c9eb176cae7a998a68d8c68e9f08ace76549c6ae"
+}
